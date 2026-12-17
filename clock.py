@@ -4,7 +4,7 @@ from time import strftime, sleep
 import calendar, datetime
 
 bgcolour = "#0f0f0f"
-fgcolour = "#2E6C7B"
+fgcolour = "#ab9ba3"
 
 window = Tk()
 window.geometry("600x300")
